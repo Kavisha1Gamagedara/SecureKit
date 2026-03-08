@@ -9,3 +9,2240 @@ INFO:root:Database connection initialized.
 INFO:root:Database connection initialized.
 INFO:root:Database connection initialized.
 INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Patient Registered: sup2@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Patient login: sup2@gmail.com
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Database connection initialized.
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Unhandled error: 'Collection' object is not callable. If you meant to call the 'get_email_by_token' method on a 'Database' object it is failing because no such method exists.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Patient login: sup2@gmail.com
+INFO:root:Unhandled error: name 'db' is not defined
+INFO:root:Database connection initialized.
+INFO:root:Patient login: sup2@gmail.com
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Database connection initialized.
+INFO:root:Patient login: sup2@gmail.com
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=1)
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+WARNING:passlib.handlers.bcrypt:(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\kavis\OneDrive\Desktop\nsbm\SecureHealthApp\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+INFO:root:Unhandled error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Unhandled error: 'FakeCollection' object has no attribute 'find'
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Unhandled error: 'FakeCollection' object has no attribute 'find'
+INFO:root:New Patient Registered: sup2@gmail.com
+INFO:root:Patient login: sup2@gmail.com
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Unhandled error: 'FakeCollection' object has no attribute 'find'
+INFO:root:Admin fetched system logs
+INFO:root:Unhandled error: 'FakeCollection' object has no attribute 'find'
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Unhandled error: 'FakeCollection' object has no attribute 'find'
+INFO:root:Admin fetched system logs
+INFO:root:Unhandled error: 'FakeCollection' object has no attribute 'find'
+INFO:root:New Patient Registered: sup3@gmail.com
+INFO:root:Patient accessed profile: sup2@gmail.com
+INFO:root:Patient login: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+INFO:root:New Patient Registered: sup4@gmail.com
+INFO:root:New Patient Registered: sup5@gmail.com
+INFO:root:Patient login: sup5@gmail.com
+INFO:root:Patient accessed profile: sup5@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched patients list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=4)
+INFO:root:Patient login: sup6@gmail.com
+INFO:root:Patient accessed profile: sup6@gmail.com
+INFO:root:Patient accessed profile: sup6@gmail.com
+INFO:root:Admin fetched patients list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Patient Registered (TOTP created): sup7@gmail.com
+INFO:root:Patient completed 2FA: sup7@gmail.com
+INFO:root:Patient accessed profile: sup6@gmail.com
+INFO:root:Patient login: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Patient login: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Doctor Registered: doc1@gmail.com
+INFO:root:Doctor login: doc1@gmail.com
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Doctor fetched patient list (count=7)
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Doctor fetched patient list (count=7)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Doctor login: doc1@gmail.com
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Doctor fetched patient list (count=7)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Doctor Registered: doc2@gmail.com
+INFO:root:Doctor login: doc2@gmail.com
+INFO:root:Doctor fetched patient list (count=7)
+INFO:root:Doctor accessed profile: doc2@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Doctor login: doc1@gmail.com
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Doctor doc1@gmail.com fetched assigned patient list (count=0)
+INFO:root:Doctor doc1@gmail.com fetched assigned patient list (count=0)
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Doctor login: doc2@gmail.com
+INFO:root:Doctor doc2@gmail.com fetched assigned patient list (count=0)
+INFO:root:Doctor accessed profile: doc2@gmail.com
+INFO:root:Patient login: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=2)
+INFO:root:Admin set assigned_doctor_email for sup2@gmail.com -> doc2@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=2)
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=2)
+INFO:root:Admin set assigned_doctor_email for sup7@gmail.com -> doc1@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=2)
+INFO:root:Patient login: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Doctor login: doc1@gmail.com
+INFO:root:Doctor doc1@gmail.com fetched assigned patient list (count=1)
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Patient login: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Appointment created: 679c975f59cb4870aba332ccfcd9b534 patient=sup7@gmail.com doctor=doc2@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Appointment created: b73e1ab11862428bb8015c917ba2c1b5 patient=sup7@gmail.com doctor=doc2@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Appointment check-in: 679c975f59cb4870aba332ccfcd9b534 patient=sup7@gmail.com
+INFO:root:Doctor login: doc2@gmail.com
+INFO:root:Doctor accessed profile: doc2@gmail.com
+INFO:root:Doctor doc2@gmail.com fetched assigned patient list (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=2)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=2)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Unhandled error: ac-98pbkbq-shard-00-01.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-98pbkbq-shard-00-00.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-98pbkbq-shard-00-02.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 696f2b0a2a54ff499a51bf5f, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-98pbkbq-shard-00-00.efthzk1.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-98pbkbq-shard-00-00.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-98pbkbq-shard-00-01.efthzk1.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-98pbkbq-shard-00-01.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-98pbkbq-shard-00-02.efthzk1.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-98pbkbq-shard-00-02.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+INFO:root:Unhandled error: ac-98pbkbq-shard-00-01.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-98pbkbq-shard-00-00.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),ac-98pbkbq-shard-00-02.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 696f2b0a2a54ff499a51bf5f, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-98pbkbq-shard-00-00.efthzk1.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-98pbkbq-shard-00-00.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-98pbkbq-shard-00-01.efthzk1.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-98pbkbq-shard-00-01.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-98pbkbq-shard-00-02.efthzk1.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-98pbkbq-shard-00-02.efthzk1.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+INFO:root:New Doctor Registered: doc3@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Doctor Registered: doc03@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin approved doctor application: pending@example.com
+INFO:root:New Doctor Application Submitted: doc4@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin approved doctor application: applyonly@example.com
+INFO:root:Admin approved doctor application: applyonly@example.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin approved doctor application: doc4@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=0)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:New Doctor Application Submitted: doc5@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Database connection initialized.
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Patient login: sup7@gmail.com
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Appointment created: 497ba1d118df4408af3b7e34be4c5611 patient=sup7@gmail.com doctor=doc4@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin approved appointment 497ba1d118df4408af3b7e34be4c5611 -> doctor=doc4@gmail.com
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Patient accessed profile: sup7@gmail.com
+INFO:root:Patient login: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Appointment created: 5a115b9fa86c4f30876f796829086f9f patient=sup3@gmail.com doctor=doc4@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin approved appointment 5a115b9fa86c4f30876f796829086f9f -> doctor=doc4@gmail.com
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Patient login: sup5@gmail.com
+INFO:root:Patient accessed profile: sup5@gmail.com
+INFO:root:Appointment created: e40ea58bef8745ba8db4166ee59ee8a5 patient=sup5@gmail.com doctor=doc4@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Appointment created: 5244689af5884bd9b69daea1aa5e66db patient=sup5@gmail.com doctor=doc4@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Appointment cancelled: 5244689af5884bd9b69daea1aa5e66db patient=sup5@gmail.com
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Appointment created: 0d51c62b17e149aeb44561f63e260318 patient=sup5@gmail.com doctor=doc1@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin approved appointment 0d51c62b17e149aeb44561f63e260318 -> doctor=doc1@gmail.com
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin rejected appointment e40ea58bef8745ba8db4166ee59ee8a5 reason=same time
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Database connection initialized.
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=7)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Unhandled error: Missing DATA_ENCRYPTION_KEY. Set it to a 32-byte key (base64url or hex).
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Unhandled error: Missing DATA_ENCRYPTION_KEY. Set it to a 32-byte key (base64url or hex).
+INFO:root:Unhandled error: Missing DATA_ENCRYPTION_KEY. Set it to a 32-byte key (base64url or hex).
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Patient Registered (TOTP created): sup8@gmail.com
+INFO:root:Patient completed 2FA: sup8@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:New Patient Registered (TOTP created): kavgam@gmail.com
+INFO:root:Patient completed 2FA: kavgam@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Doctor login: doc1@gmail.com
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Doctor doc1@gmail.com fetched assigned patient list (count=1)
+INFO:root:Doctor doc1@gmail.com updated medical history for patient sup5@gmail.com
+INFO:root:Doctor doc1@gmail.com fetched assigned patient list (count=1)
+INFO:root:Doctor accessed profile: doc1@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Appointment created: 84b3dd8367ad40119f3d45a5dca06815 patient=kavgam@gmail.com doctor=doc3@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Appointment created: 7c2f781f90614c12b68ff33ce982f4bd patient=kavgam@gmail.com doctor=doc3@gmail.com
+INFO:root:Unhandled error: [TypeError("'ObjectId' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Database connection initialized.
+INFO:root:Admin login
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=1)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient updated profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Appointment updated: 84b3dd8367ad40119f3d45a5dca06815 patient=kavgam@gmail.com doctor=doc4@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Appointment cancelled: 84b3dd8367ad40119f3d45a5dca06815 patient=kavgam@gmail.com
+INFO:root:Appointment updated: 7c2f781f90614c12b68ff33ce982f4bd patient=kavgam@gmail.com doctor=doc3@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Database connection initialized.
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient updated profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+INFO:root:Someone accessed the root page.
+INFO:root:Database connection initialized.
+INFO:root:Patient login: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:Patient accessed profile: sup3@gmail.com
+INFO:root:New Doctor Application Submitted: doc@gmail.com
+INFO:root:New Doctor Application Submitted: doc10@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=8)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=3)
+INFO:root:Admin fetched doctors list (count=4)
+INFO:root:Admin approved doctor application: doc10@gmail.com
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Doctor login: doc10@gmail.com
+INFO:root:Doctor accessed profile: doc10@gmail.com
+INFO:root:Doctor doc10@gmail.com fetched assigned patient list (count=0)
+INFO:root:Doctor accessed profile: doc10@gmail.com
+INFO:root:Doctor accessed profile: doc10@gmail.com
+INFO:root:Doctor doc10@gmail.com fetched assigned patient list (count=0)
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+INFO:root:Someone accessed the root page.
+INFO:root:Admin login
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Admin fetched patients list (count=9)
+INFO:root:Admin fetched system logs
+INFO:root:Admin fetched doctors list (count=5)
+INFO:root:Admin fetched pending doctor applications (count=2)
+INFO:root:Doctor login: doc10@gmail.com
+INFO:root:Doctor accessed profile: doc10@gmail.com
+INFO:root:Doctor doc10@gmail.com fetched assigned patient list (count=0)
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:New Patient Registered (TOTP created): kavgam8120@gmail.com
