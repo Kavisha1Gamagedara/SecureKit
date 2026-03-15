@@ -224,17 +224,17 @@ export default function DoctorDashboard({ onLogout }) {
         </div>
 
         <div className="relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-[10px] font-black tracking-[0.2em] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-black tracking-[0.2em] uppercase">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             Specialist Verified
           </div>
-          <h2 className="text-5xl md:text-6xl font-extrabold tracking-tight">Clinical <span className="text-sky-400 font-serif italic">Hub</span></h2>
+          <h2 className="text-6xl md:text-7xl font-extrabold tracking-tight">Clinical <span className="text-sky-400 font-serif italic">Hub</span></h2>
           {profile && (
             <div className="flex items-center gap-4 text-slate-400">
               <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-2xl">👨‍⚕️</div>
               <div className="space-y-0.5">
-                <div className="text-white font-bold text-lg">{profile.full_name || profile.email}</div>
-                <div className="text-xs font-black uppercase tracking-widest text-indigo-400">{profile.department || 'General Practice'} • License {profile.license_id || 'unassigned'}</div>
+                <div className="text-white font-bold text-xl">{profile.full_name || profile.email}</div>
+                <div className="text-sm font-black uppercase tracking-widest text-indigo-400">{profile.department || 'General Practice'} • License {profile.license_id || 'unassigned'}</div>
               </div>
             </div>
           )}
@@ -276,13 +276,13 @@ export default function DoctorDashboard({ onLogout }) {
           <div className="bg-white rounded-[3rem] shadow-xl shadow-slate-200 border border-slate-100 p-10 space-y-8 min-h-[500px]">
             <div className="flex items-center justify-between">
               <h3 className="text-2xl font-black text-slate-900 tracking-tight italic">Assigned <span className="text-indigo-600">Encounters</span></h3>
-              <div className="px-5 py-2 bg-indigo-50 text-indigo-600 text-[10px] font-black rounded-xl uppercase tracking-widest">{appointments.length} Total</div>
+              <div className="px-5 py-2 bg-indigo-50 text-indigo-600 text-xs font-black rounded-xl uppercase tracking-widest">{appointments.length} Total</div>
             </div>
 
             <div className="overflow-x-auto pr-2 custom-scrollbar">
               <table className="w-full text-left border-separate border-spacing-y-4">
                 <thead>
-                  <tr className="text-[10px] font-black text-slate-400 uppercase tracking-widest">
+                  <tr className="text-xs font-black text-slate-400 uppercase tracking-widest">
                     <th className="px-6 pb-2">Reference ID</th>
                     <th className="px-6 pb-2">Patient Entity</th>
                     <th className="px-6 pb-2">Timeline</th>
@@ -295,28 +295,28 @@ export default function DoctorDashboard({ onLogout }) {
                     return (
                       <tr key={a.appointment_id} className="group bg-slate-50/50 hover:bg-white transition-all shadow-sm hover:shadow-xl rounded-2xl">
                         <td className="px-6 py-6 first:rounded-l-2xl">
-                          <span className="font-mono text-[10px] font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-lg italic">
+                          <span className="font-mono text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-lg italic">
                             #{a.appointment_number || 'ENC-' + a.appointment_id.slice(0, 4)}
                           </span>
                         </td>
                         <td className="px-6 py-6 font-bold text-slate-700 text-sm">
                           {a.patient_email || '-'}
                         </td>
-                        <td className="px-6 py-6 italic text-slate-400 text-[10px] font-bold uppercase tracking-tighter">
+                        <td className="px-6 py-6 italic text-slate-400 text-xs font-bold uppercase tracking-tighter">
                           {a.scheduled_time || '-'}
                         </td>
                         <td className="px-6 py-6 text-right last:rounded-r-2xl">
                           {st === 'approved' ? (
                             <div className="flex justify-end gap-2">
                               <button
-                                className="px-4 py-2 bg-emerald-500 text-white text-[10px] font-black rounded-lg hover:bg-emerald-600 transition-all uppercase"
+                                className="px-4 py-2 bg-emerald-500 text-white text-xs font-black rounded-lg hover:bg-emerald-600 transition-all uppercase"
                                 onClick={() => decideAppointment(a.appointment_id, 'accept')}
                                 disabled={saving}
                               >
                                 Accept
                               </button>
                               <button
-                                className="px-4 py-2 bg-slate-200 text-slate-500 text-[10px] font-black rounded-lg hover:bg-rose-500 hover:text-white transition-all uppercase"
+                                className="px-4 py-2 bg-slate-200 text-slate-500 text-xs font-black rounded-lg hover:bg-rose-500 hover:text-white transition-all uppercase"
                                 onClick={() => decideAppointment(a.appointment_id, 'reject')}
                                 disabled={saving}
                               >
@@ -324,7 +324,7 @@ export default function DoctorDashboard({ onLogout }) {
                               </button>
                             </div>
                           ) : (
-                            <span className={`px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest ${st === 'confirmed' ? 'bg-emerald-100 text-emerald-700' :
+                            <span className={`px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest ${st === 'confirmed' ? 'bg-emerald-100 text-emerald-700' :
                                 st === 'cancelled' ? 'bg-rose-100 text-rose-700' : 'bg-slate-100 text-slate-400'
                               }`}>{st}</span>
                           )}
@@ -364,12 +364,12 @@ export default function DoctorDashboard({ onLogout }) {
                   <div className="flex items-center gap-3">
                     <div className={`w-10 h-10 rounded-xl flex items-center justify-center text-lg ${p.email === selectedEmail ? 'bg-white/10' : 'bg-white shadow-sm'}`}>👤</div>
                     <div className="min-w-0">
-                      <div className="font-bold truncate text-sm">{p.full_name || '-'}</div>
-                      <div className={`text-[10px] truncate ${p.email === selectedEmail ? 'text-indigo-200' : 'text-slate-400'}`}>{p.email}</div>
+                      <div className="font-bold truncate text-base">{p.full_name || '-'}</div>
+                      <div className={`text-xs truncate ${p.email === selectedEmail ? 'text-indigo-200' : 'text-slate-400'}`}>{p.email}</div>
                     </div>
                   </div>
                   <div className="text-right">
-                    <div className={`text-[10px] font-black italic ${p.email === selectedEmail ? 'text-white' : 'text-indigo-600'}`}>AGE {p.age ?? '?'}</div>
+                    <div className={`text-xs font-black italic ${p.email === selectedEmail ? 'text-white' : 'text-indigo-600'}`}>AGE {p.age ?? '?'}</div>
                   </div>
                 </div>
               ))}
@@ -389,17 +389,17 @@ export default function DoctorDashboard({ onLogout }) {
             ) : (
               <div className="space-y-6 relative z-10 animate-fade-in">
                 <div className="space-y-1">
-                  <div className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400">Subject Identity</div>
-                  <div className="text-lg font-bold">{selectedPatient?.full_name || selectedEmail}</div>
+                  <div className="text-xs font-black uppercase tracking-[0.2em] text-indigo-400">Subject Identity</div>
+                  <div className="text-xl font-bold">{selectedPatient?.full_name || selectedEmail}</div>
                 </div>
 
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <label className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-500">Medical Trajectory</label>
-                    <span className="text-[8px] font-mono text-slate-600">v-2.1 Secure_Edit</span>
+                    <label className="text-xs font-black uppercase tracking-[0.2em] text-slate-500">Medical Trajectory</label>
+                    <span className="text-xs font-mono text-slate-600">v-2.1 Secure_Edit</span>
                   </div>
                   <textarea
-                    className="w-full min-h-[220px] px-6 py-5 rounded-3xl bg-white/5 border border-white/10 focus:border-sky-400/50 outline-none transition-all font-mono text-xs leading-relaxed text-slate-300 custom-scrollbar"
+                    className="w-full min-h-[220px] px-6 py-5 rounded-3xl bg-white/5 border border-white/10 focus:border-sky-400/50 outline-none transition-all font-mono text-sm leading-relaxed text-slate-300 custom-scrollbar"
                     placeholder="Initialize medical data entry..."
                     value={medicalHistoryDraft}
                     onChange={(e) => setMedicalHistoryDraft(e.target.value)}

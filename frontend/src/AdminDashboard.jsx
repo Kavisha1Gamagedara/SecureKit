@@ -207,12 +207,12 @@ export default function AdminDashboard() {
         </div>
 
         <div className="relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-indigo-300 text-[10px] font-black tracking-[0.2em] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-indigo-300 text-xs font-black tracking-[0.2em] uppercase">
             <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
             Administrative Authority
           </div>
-          <h2 className="text-5xl md:text-6xl font-extrabold tracking-tight italic">Control <span className="text-indigo-400">Center</span></h2>
-          <p className="text-slate-400 text-lg max-w-xl leading-relaxed">
+          <h2 className="text-6xl md:text-7xl font-extrabold tracking-tight italic">Control <span className="text-indigo-400">Center</span></h2>
+          <p className="text-slate-400 text-xl max-w-xl leading-relaxed">
             Global health orchestrations and system governance at your fingertips.
           </p>
         </div>
@@ -245,8 +245,8 @@ export default function AdminDashboard() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
               </svg>
             </div>
-            <h3 className="text-3xl font-extrabold text-slate-900 tracking-tight">System Integrity</h3>
-            <p className="text-slate-500 text-sm">Elevated privileges required. Authenticate to proceed.</p>
+            <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">System Integrity</h3>
+            <p className="text-slate-500 text-base">Elevated privileges required. Authenticate to proceed.</p>
           </div>
 
           <div className="space-y-6">
@@ -289,8 +289,8 @@ export default function AdminDashboard() {
                   </span>
                 </div>
                 <div className="space-y-1">
-                  <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{stat.label}</p>
-                  <h4 className="text-4xl font-black text-slate-900 leading-none">{stat.value}</h4>
+                  <p className="text-xs font-black uppercase tracking-widest text-slate-400">{stat.label}</p>
+                  <h4 className="text-5xl font-black text-slate-900 leading-none">{stat.value}</h4>
                 </div>
               </div>
             ))}
@@ -321,7 +321,7 @@ export default function AdminDashboard() {
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-separate border-spacing-y-3">
                     <thead>
-                      <tr className="text-[10px] font-black text-slate-400 uppercase tracking-widest">
+                      <tr className="text-xs font-black text-slate-400 uppercase tracking-widest">
                         <th className="px-4">Identity</th>
                         <th className="px-4">License / Dept</th>
                         <th className="px-4 text-right">Decisions</th>
@@ -345,13 +345,13 @@ export default function AdminDashboard() {
                           <td className="px-4 py-5 text-right last:rounded-r-2xl">
                             <div className="flex justify-end gap-2 outline-none">
                               <button
-                                className="px-4 py-2 bg-emerald-500 text-white text-[10px] font-black rounded-xl hover:bg-emerald-600 transition-all shadow-lg shadow-emerald-200 uppercase tracking-tighter"
+                                className="px-4 py-2 bg-emerald-500 text-white text-xs font-black rounded-xl hover:bg-emerald-600 transition-all shadow-lg shadow-emerald-200 uppercase tracking-tighter"
                                 onClick={() => decideDoctor(d.email, 'approve')}
                               >
                                 Approve
                               </button>
                               <button
-                                className="px-4 py-2 bg-slate-100 text-slate-400 text-[10px] font-black rounded-xl hover:bg-rose-500 hover:text-white transition-all uppercase"
+                                className="px-4 py-2 bg-slate-100 text-slate-400 text-xs font-black rounded-xl hover:bg-rose-500 hover:text-white transition-all uppercase"
                                 onClick={() => {
                                   const reason = window.prompt('Reject reason:') || '';
                                   decideDoctor(d.email, 'reject', reason);
@@ -398,8 +398,8 @@ export default function AdminDashboard() {
                           <tr key={a.appointment_id} className="bg-slate-50/50 hover:bg-white transition-all shadow-sm hover:shadow-lg rounded-2xl group">
                             <td className="px-4 py-5 first:rounded-l-2xl">
                               <div className="space-y-1">
-                                <div className="text-[10px] font-mono font-bold text-indigo-600 italic">#{a.appointment_number || i}</div>
-                                <div className="text-xs font-bold text-slate-800">{a.patient_email || '-'}</div>
+                                <div className="text-xs font-mono font-bold text-indigo-600 italic">#{a.appointment_number || i}</div>
+                                <div className="text-sm font-bold text-slate-800">{a.patient_email || '-'}</div>
                               </div>
                             </td>
                             <td className="px-4 py-5">
@@ -410,8 +410,8 @@ export default function AdminDashboard() {
                             </td>
                             <td className="px-4 py-5">
                               <div className="space-y-1">
-                                <div className="text-[10px] font-bold text-slate-700 italic">{a.scheduled_time || '-'}</div>
-                                <div className={`text-[8px] font-black uppercase tracking-widest ${st === 'confirmed' ? 'text-emerald-500' : st === 'cancelled' ? 'text-rose-500' : 'text-amber-500'
+                                <div className="text-sm font-bold text-slate-700 italic">{a.scheduled_time || '-'}</div>
+                                <div className={`text-xs font-black uppercase tracking-widest ${st === 'confirmed' ? 'text-emerald-500' : st === 'cancelled' ? 'text-rose-500' : 'text-amber-500'
                                   }`}>{st}</div>
                               </div>
                             </td>
@@ -459,10 +459,10 @@ export default function AdminDashboard() {
                       <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center shadow-sm text-lg grayscale group-hover:grayscale-0 transition-all">👤</div>
                       <div className="flex-1 min-w-0">
                         <div className="font-bold text-slate-800 truncate">{p.full_name}</div>
-                        <div className="text-[10px] text-slate-400 truncate">{p.email}</div>
+                        <div className="text-xs text-slate-400 truncate">{p.email}</div>
                       </div>
                       <div className="text-right">
-                        <div className="text-[10px] font-black text-indigo-600 italic">Age {p.age}</div>
+                        <div className="text-xs font-black text-indigo-600 italic">Age {p.age}</div>
                       </div>
                     </div>
                   ))}
@@ -479,13 +479,13 @@ export default function AdminDashboard() {
                 </div>
                 <div className="space-y-3 relative z-10">
                   {logs.slice(0, 10).map((l, i) => (
-                    <div key={i} className="text-[10px] font-mono text-slate-400 leading-relaxed py-2 border-b border-white/5 last:border-0 hover:text-white transition-colors">
+                    <div key={i} className="text-xs font-mono text-slate-400 leading-relaxed py-2 border-b border-white/5 last:border-0 hover:text-white transition-colors">
                       <span className="text-rose-500/50 mr-2">{" >>> "}</span> {l}
                     </div>
                   ))}
-                  {logs.length === 0 && <div className="text-slate-600 italic font-mono text-xs">Awaiting telemetry data...</div>}
+                  {logs.length === 0 && <div className="text-slate-600 italic font-mono text-sm">Awaiting telemetry data...</div>}
                 </div>
-                <button className="w-full py-4 text-[10px] font-black uppercase tracking-widest text-slate-500 hover:text-white transition-colors">
+                <button className="w-full py-4 text-xs font-black uppercase tracking-widest text-slate-500 hover:text-white transition-colors">
                   View Complete Archive
                 </button>
               </section>

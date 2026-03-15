@@ -105,7 +105,7 @@ export default function DoctorProfile() {
           </div>
           <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-8">
             <div className="space-y-4 text-white">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-emerald-300 text-[10px] font-black tracking-[0.3em] uppercase">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-emerald-300 text-xs font-black tracking-[0.3em] uppercase">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                 Specialist Identity Node
               </div>
@@ -120,16 +120,16 @@ export default function DoctorProfile() {
           {loading && (
             <div className="flex flex-col items-center justify-center py-12 gap-6">
               <div className="w-12 h-12 border-4 border-emerald-600 border-t-transparent rounded-full animate-spin"></div>
-              <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest animate-pulse italic">Verifying Credentials...</p>
+              <p className="text-xs font-black text-slate-400 uppercase tracking-widest animate-pulse italic">Verifying Credentials...</p>
             </div>
           )}
           {error && (
-            <div className="p-8 bg-rose-50 border border-rose-100 text-rose-600 rounded-[2.5rem] text-[10px] font-black uppercase tracking-[0.2em] animate-shake text-center shadow-lg shadow-rose-900/5 italic">
+            <div className="p-8 bg-rose-50 border border-rose-100 text-rose-600 rounded-[2.5rem] text-xs font-black uppercase tracking-[0.2em] animate-shake text-center shadow-lg shadow-rose-900/5 italic">
               Credentialing Matrix Error: {error}
             </div>
           )}
           {status && (
-            <div className="p-8 bg-emerald-50 border border-emerald-100 text-emerald-600 rounded-[2.5rem] text-[10px] font-black uppercase tracking-[0.2em] text-center shadow-lg shadow-emerald-900/5 italic animate-fade-in">
+            <div className="p-8 bg-emerald-50 border border-emerald-100 text-emerald-600 rounded-[2.5rem] text-xs font-black uppercase tracking-[0.2em] text-center shadow-lg shadow-emerald-900/5 italic animate-fade-in">
               System Update: {status}
             </div>
           )}
@@ -138,7 +138,7 @@ export default function DoctorProfile() {
             <form onSubmit={submit} className="grid gap-12">
               <div className="grid md:grid-cols-2 gap-10">
                 <div className="space-y-4">
-                  <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em] px-4">Network ID (@)</label>
+                  <label className="text-xs font-black text-slate-400 uppercase tracking-[0.4em] px-4">Network ID (@)</label>
                   <input
                     className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50 border border-slate-100 font-bold text-slate-400 transition-all outline-none cursor-not-allowed italic"
                     value={profile.email || ''}
@@ -147,7 +147,7 @@ export default function DoctorProfile() {
                 </div>
 
                 <div className="space-y-4">
-                  <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em] px-4">Full Legal Name</label>
+                  <label className="text-xs font-black text-slate-400 uppercase tracking-[0.4em] px-4">Full Legal Name</label>
                   <input
                     className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-bold text-slate-800 focus:ring-8 focus:ring-emerald-500/5 focus:border-emerald-500 transition-all outline-none"
                     value={fullName}
@@ -158,7 +158,7 @@ export default function DoctorProfile() {
 
               <div className="grid md:grid-cols-2 gap-10">
                 <div className="space-y-4">
-                  <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em] px-4">Global License ID</label>
+                  <label className="text-xs font-black text-slate-400 uppercase tracking-[0.4em] px-4">Global License ID</label>
                   <input
                     className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-bold text-slate-800 focus:ring-8 focus:ring-emerald-500/5 focus:border-emerald-500 transition-all outline-none tracking-widest"
                     value={licenseId}
@@ -167,7 +167,7 @@ export default function DoctorProfile() {
                 </div>
 
                 <div className="space-y-4">
-                  <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em] px-4">Clinical vertical</label>
+                  <label className="text-xs font-black text-slate-400 uppercase tracking-[0.4em] px-4">Clinical vertical</label>
                   <input
                     className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-bold text-slate-800 focus:ring-8 focus:ring-emerald-500/5 focus:border-emerald-500 transition-all outline-none"
                     value={department}
@@ -180,7 +180,7 @@ export default function DoctorProfile() {
                 <button
                   type="submit"
                   disabled={saving}
-                  className="px-14 py-7 bg-slate-900 text-white font-black text-xs uppercase tracking-[0.3em] hover:bg-indigo-600 transition-all shadow-[0_25px_50px_rgba(0,0,0,0.1)] active:scale-95 italic disabled:opacity-50"
+                  className="px-14 py-7 bg-slate-900 text-white font-black text-sm uppercase tracking-[0.3em] hover:bg-indigo-600 transition-all shadow-[0_25px_50px_rgba(0,0,0,0.1)] active:scale-95 italic disabled:opacity-50"
                 >
                   {saving ? (
                     <span className="flex items-center gap-3">

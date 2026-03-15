@@ -12,7 +12,7 @@ function ServiceCard({ icon, title, items }) {
           <h3 className="text-2xl font-black text-slate-900 mb-6 tracking-tighter italic">{title}</h3>
           <ul className="space-y-4">
             {items.map((item) => (
-              <li key={item} className="flex items-center gap-4 text-xs font-bold text-slate-500 uppercase tracking-widest">
+              <li key={item} className="flex items-center gap-4 text-sm font-bold text-slate-500 uppercase tracking-widest">
                 <span className="w-2 h-2 rounded-full bg-indigo-500"></span>
                 {item}
               </li>
@@ -32,7 +32,7 @@ function CheckItem({ children }) {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7" />
         </svg>
       </div>
-      <span className="font-black text-[11px] text-slate-400 uppercase tracking-[0.2em] group-hover:text-slate-900 transition-colors">{children}</span>
+      <span className="font-black text-sm text-slate-400 uppercase tracking-[0.2em] group-hover:text-slate-900 transition-colors">{children}</span>
     </li>
   );
 }
@@ -50,7 +50,7 @@ export default function Services({ onNavigate }) {
 
         <div className="relative p-16 md:p-32 grid lg:grid-cols-2 gap-24 items-center">
           <div className="animate-fade-in space-y-10">
-            <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-sky-300 text-[10px] font-black tracking-[0.4em] uppercase">
+            <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-sky-300 text-xs font-black tracking-[0.4em] uppercase">
               <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
               Protocol Ecosystem
             </div>
@@ -64,14 +64,14 @@ export default function Services({ onNavigate }) {
               <button
                 type="button"
                 onClick={() => onNavigate('appointments')}
-                className="px-12 py-6 rounded-[2rem] font-black text-xs uppercase tracking-widest bg-white text-slate-900 hover:bg-sky-400 transition-all shadow-[0_20px_50px_rgba(255,255,255,0.1)] active:scale-95 italic"
+                className="px-12 py-6 rounded-[2rem] font-black text-sm uppercase tracking-widest bg-white text-slate-900 hover:bg-sky-400 transition-all shadow-[0_20px_50px_rgba(255,255,255,0.1)] active:scale-95 italic"
               >
                 Enter Registry
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate('doctors')}
-                className="px-12 py-6 rounded-[2rem] font-black text-xs uppercase tracking-widest bg-white/5 hover:bg-white/10 border border-white/10 transition-all backdrop-blur active:scale-95"
+                className="px-12 py-6 rounded-[2rem] font-black text-sm uppercase tracking-widest bg-white/5 hover:bg-white/10 border border-white/10 transition-all backdrop-blur active:scale-95"
               >
                 Map Specialists
               </button>
@@ -97,7 +97,7 @@ export default function Services({ onNavigate }) {
       {/* Core Services Grid */}
       <section className="max-w-7xl mx-auto px-8 space-y-24">
         <div className="text-center space-y-6 max-w-3xl mx-auto">
-          <div className="text-[10px] font-black text-indigo-500 uppercase tracking-[0.5em] leading-none mb-4">Service Verticals</div>
+          <div className="text-xs font-black text-indigo-500 uppercase tracking-[0.5em] leading-none mb-4">Service Verticals</div>
           <h3 className="text-5xl md:text-6xl font-black text-slate-900 tracking-tighter italic">Clinical <span className="text-indigo-600">Architectures</span></h3>
           <p className="text-xl text-slate-500 font-medium leading-relaxed">Engineered for absolute medical precision across the clinical spectrum.</p>
         </div>
@@ -166,7 +166,7 @@ export default function Services({ onNavigate }) {
           <div className="p-16 md:p-24 grid lg:grid-cols-2 gap-24 items-center">
             <div className="space-y-12">
               <div className="space-y-6">
-                <div className="text-[10px] font-black text-indigo-500 uppercase tracking-[0.4em]">System Attributes</div>
+                <div className="text-xs font-black text-indigo-500 uppercase tracking-[0.4em]">System Attributes</div>
                 <h3 className="text-5xl font-black text-slate-900 tracking-tighter italic italic leading-none">Substrate <br /><span className="text-indigo-600">Integrity</span></h3>
                 <p className="text-xl text-slate-500 leading-relaxed font-medium">
                   The protocol is layered upon a distributed, failsafe architecture ensuring persistent clinical availability.
@@ -186,23 +186,23 @@ export default function Services({ onNavigate }) {
               <div className="bg-slate-900 rounded-[4rem] p-12 md:p-16 text-white shadow-3xl relative overflow-hidden group border border-slate-800">
                 <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-indigo-500 via-sky-500 to-emerald-500"></div>
                 <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-indigo-500/10 blur-[100px]"></div>
-                <h4 className="text-[10px] font-black tracking-[0.5em] uppercase text-indigo-400 mb-12">Telemetry Snapshot</h4>
+                <h4 className="text-xs font-black tracking-[0.5em] uppercase text-indigo-400 mb-12">Telemetry Snapshot</h4>
                 <div className="grid grid-cols-2 gap-12">
                   <div className="space-y-3">
                     <div className="text-4xl font-black text-sky-400 italic">99.99<span className="text-sm font-sans not-italic">%</span></div>
-                    <div className="text-[9px] font-black text-slate-500 tracking-[0.3em] uppercase">Matrix Uptime</div>
+                    <div className="text-xs font-black text-slate-500 tracking-[0.3em] uppercase">Matrix Uptime</div>
                   </div>
                   <div className="space-y-3">
                     <div className="text-4xl font-black text-indigo-400 italic">0.8<span className="text-sm font-sans not-italic">ms</span></div>
-                    <div className="text-[9px] font-black text-slate-500 tracking-[0.3em] uppercase">Sync Latency</div>
+                    <div className="text-xs font-black text-slate-500 tracking-[0.3em] uppercase">Sync Latency</div>
                   </div>
                   <div className="space-y-3">
                     <div className="text-4xl font-black text-emerald-400 italic">Zero</div>
-                    <div className="text-[9px] font-black text-slate-500 tracking-[0.3em] uppercase">Incursions</div>
+                    <div className="text-xs font-black text-slate-500 tracking-[0.3em] uppercase">Incursions</div>
                   </div>
                   <div className="space-y-3">
                     <div className="text-4xl font-black text-white italic">Level-4</div>
-                    <div className="text-[9px] font-black text-slate-500 tracking-[0.3em] uppercase">Compliance</div>
+                    <div className="text-xs font-black text-slate-500 tracking-[0.3em] uppercase">Compliance</div>
                   </div>
                 </div>
               </div>
@@ -228,7 +228,7 @@ export default function Services({ onNavigate }) {
           ].map((d) => (
             <div key={d.label} className="bg-white rounded-[2.5rem] border border-slate-100 shadow-xl shadow-slate-50 p-8 text-center hover:-translate-y-2 hover:shadow-indigo-50 transition-all duration-500 group">
               <div className="text-4xl mb-6 grayscale group-hover:grayscale-0 transition-all duration-500">{d.icon}</div>
-              <div className="text-[10px] font-black text-slate-500 uppercase tracking-widest group-hover:text-slate-900">{d.label}</div>
+              <div className="text-xs font-black text-slate-500 uppercase tracking-widest group-hover:text-slate-900">{d.label}</div>
             </div>
           ))}
         </div>
@@ -246,8 +246,8 @@ export default function Services({ onNavigate }) {
               Join the vanguard of medical professionals orchestrating health through SecureKit.
             </p>
             <div className="flex flex-wrap justify-center gap-8 pt-6">
-              <button onClick={() => onNavigate('appointments')} className="px-12 py-7 bg-white text-slate-900 rounded-[2.5rem] font-black text-xs uppercase tracking-widest shadow-2xl hover:bg-sky-400 transition-all active:scale-95 italic">Initialize Mission</button>
-              <button onClick={() => onNavigate('register')} className="px-12 py-7 bg-white/5 text-white rounded-[2.5rem] font-black text-xs uppercase tracking-widest border border-white/10 hover:bg-white/10 transition-all active:scale-95 italic backdrop-blur">Secure Enrollment</button>
+              <button onClick={() => onNavigate('appointments')} className="px-12 py-7 bg-white text-slate-900 rounded-[2.5rem] font-black text-sm uppercase tracking-widest shadow-2xl hover:bg-sky-400 transition-all active:scale-95 italic">Initialize Mission</button>
+              <button onClick={() => onNavigate('register')} className="px-12 py-7 bg-white/5 text-white rounded-[2.5rem] font-black text-sm uppercase tracking-widest border border-white/10 hover:bg-white/10 transition-all active:scale-95 italic backdrop-blur">Secure Enrollment</button>
             </div>
           </div>
         </div>

@@ -312,12 +312,12 @@ export default function PatientDashboard({ onAuthChange }) {
         </div>
 
         <div className="relative z-10 space-y-8">
-          <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-indigo-300 text-[10px] font-black tracking-[0.3em] uppercase">
+          <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-indigo-300 text-xs font-black tracking-[0.3em] uppercase">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             Citizen Sync Active
           </div>
-          <h2 className="text-6xl md:text-7xl font-black italic tracking-tighter leading-none">Patient <span className="text-sky-400 font-serif">Dashboard</span></h2>
-          <p className="text-slate-400 text-xl max-w-xl leading-relaxed font-medium">
+          <h2 className="text-7xl md:text-8xl font-black italic tracking-tighter leading-none">Patient <span className="text-sky-400 font-serif">Dashboard</span></h2>
+          <p className="text-slate-400 text-2xl max-w-xl leading-relaxed font-medium">
             Centralized orchestration of your clinical trajectory. Managing encounters with absolute precision.
           </p>
         </div>
@@ -326,14 +326,14 @@ export default function PatientDashboard({ onAuthChange }) {
           <div className="relative z-10 flex flex-wrap gap-6">
             <button
               type="button"
-              className="px-10 py-5 rounded-[2rem] bg-white/5 border border-white/10 text-[10px] font-black uppercase tracking-widest hover:bg-white/10 transition-all backdrop-blur active:scale-95"
+              className="px-10 py-5 rounded-[2rem] bg-white/5 border border-white/10 text-xs font-black uppercase tracking-widest hover:bg-white/10 transition-all backdrop-blur active:scale-95"
               onClick={() => fetchAppointments(token)}
             >
               Refresh Stream
             </button>
             <button
               type="button"
-              className="px-10 py-5 rounded-[2rem] bg-rose-600 text-white text-[10px] font-black uppercase tracking-widest hover:bg-rose-500 transition-all shadow-2xl shadow-rose-900/40 active:scale-95 italic"
+              className="px-10 py-5 rounded-[2rem] bg-rose-600 text-white text-xs font-black uppercase tracking-widest hover:bg-rose-500 transition-all shadow-2xl shadow-rose-900/40 active:scale-95 italic"
               onClick={logout}
             >
               Logout
@@ -359,7 +359,7 @@ export default function PatientDashboard({ onAuthChange }) {
 
               <form onSubmit={login} className="space-y-8">
                 <div className="space-y-3">
-                  <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] px-1">Email (@)</label>
+                  <label className="text-xs font-black text-slate-400 uppercase tracking-[0.3em] px-1">Email (@)</label>
                   <input
                     name="email"
                     className="w-full px-8 py-5 rounded-[2rem] border border-slate-100 focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 outline-none transition-all bg-slate-50/50 font-bold text-slate-800 placeholder:text-slate-300"
@@ -369,7 +369,7 @@ export default function PatientDashboard({ onAuthChange }) {
                   />
                 </div>
                 <div className="space-y-3">
-                  <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] px-1">Password</label>
+                  <label className="text-xs font-black text-slate-400 uppercase tracking-[0.3em] px-1">Password</label>
                   <input
                     name="password"
                     className="w-full px-8 py-5 rounded-[2rem] border border-slate-100 focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 outline-none transition-all bg-slate-50/50 font-bold text-slate-800 placeholder:text-slate-300"
@@ -379,7 +379,7 @@ export default function PatientDashboard({ onAuthChange }) {
                   />
                 </div>
                 <button
-                  className="w-full py-6 rounded-[2rem] bg-indigo-600 hover:bg-slate-900 text-white font-black text-xs uppercase tracking-[0.2em] transition-all shadow-2xl shadow-indigo-100 active:scale-95 italic mt-6"
+                  className="w-full py-6 rounded-[2rem] bg-indigo-600 hover:bg-slate-900 text-white font-black text-sm uppercase tracking-[0.2em] transition-all shadow-2xl shadow-indigo-100 active:scale-95 italic mt-6"
                   type="submit"
                 >
                   Initiate Secure Pipeline
@@ -416,7 +416,7 @@ export default function PatientDashboard({ onAuthChange }) {
                     Confirm Synchronization
                   </button>
                   <button
-                    className="w-full py-4 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 hover:text-rose-500 transition-colors"
+                    className="w-full py-4 text-xs font-black uppercase tracking-[0.2em] text-slate-400 hover:text-rose-500 transition-colors"
                     type="button"
                     onClick={() => { setNeeds2fa(false); setPendingCreds({ email: '', password: '' }); setOtp(''); }}
                   >
@@ -446,7 +446,7 @@ export default function PatientDashboard({ onAuthChange }) {
                     key={tab.id}
                     type="button"
                     className={
-                      'w-full flex items-center gap-6 px-8 py-6 rounded-[2rem] text-xs font-black uppercase tracking-widest transition-all group ' +
+                      'w-full flex items-center gap-6 px-8 py-6 rounded-[2rem] text-sm font-black uppercase tracking-widest transition-all group ' +
                       (activeTab === tab.id
                         ? 'bg-indigo-600 text-white shadow-2xl shadow-indigo-200 italic'
                         : 'text-slate-500 hover:bg-slate-50 hover:text-indigo-600')
@@ -465,7 +465,7 @@ export default function PatientDashboard({ onAuthChange }) {
                 <div className="space-y-6">
                   <div className="flex items-center gap-4">
                     <div className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></div>
-                    <span className="text-[10px] font-black text-emerald-500 uppercase tracking-widest leading-none">Status: Nominal</span>
+                    <span className="text-xs font-black text-emerald-500 uppercase tracking-widest leading-none">Status: Nominal</span>
                   </div>
                   <p className="text-sm text-slate-400 leading-relaxed font-medium">
                     End-to-end clinical encryption is active. Your biological data is shielded by SecureKit protocols.
@@ -487,7 +487,7 @@ export default function PatientDashboard({ onAuthChange }) {
                   </div>
                   <button
                     type="button"
-                    className="px-8 py-4 rounded-[1.5rem] bg-indigo-50 text-indigo-600 text-[10px] font-black uppercase tracking-widest hover:bg-indigo-100 transition-all active:scale-95"
+                    className="px-8 py-4 rounded-[1.5rem] bg-indigo-50 text-indigo-600 text-xs font-black uppercase tracking-widest hover:bg-indigo-100 transition-all active:scale-95"
                     onClick={() => fetchAppointments(token)}
                   >
                     Sync Records
@@ -497,13 +497,13 @@ export default function PatientDashboard({ onAuthChange }) {
                 {loading ? (
                   <div className="py-32 flex flex-col items-center justify-center space-y-8">
                     <div className="w-16 h-16 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin shadow-inner"></div>
-                    <p className="text-slate-400 font-black animate-pulse uppercase tracking-[0.4em] text-[10px]">Filtering Records...</p>
+                    <p className="text-slate-400 font-black animate-pulse uppercase tracking-[0.4em] text-xs">Filtering Records...</p>
                   </div>
                 ) : appointments.length > 0 ? (
                   <div className="overflow-x-auto -mx-12 px-12 pb-8">
                     <table className="w-full text-left border-separate border-spacing-y-6">
                       <thead>
-                        <tr className="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">
+                        <tr className="text-xs font-black text-slate-300 uppercase tracking-[0.4em]">
                           <th className="px-8 pb-4">Lead Specialist</th>
                           <th className="px-8 pb-4">Clinical Vertical</th>
                           <th className="px-8 pb-4 text-center">Temporal Index</th>
@@ -523,18 +523,18 @@ export default function PatientDashboard({ onAuthChange }) {
                                   <div className="w-14 h-14 rounded-2xl bg-white border border-slate-100 flex items-center justify-center text-3xl shadow-sm group-hover:rotate-3 transition-transform">🩺</div>
                                   <div className="space-y-1">
                                     <span className="font-black text-slate-800 italic block leading-none">{doctorLabel}</span>
-                                    <span className="text-[9px] text-slate-400 font-bold uppercase tracking-widest">{a.doctor_email}</span>
+                                    <span className="text-xs text-slate-400 font-bold uppercase tracking-widest">{a.doctor_email}</span>
                                   </div>
                                 </div>
                               </td>
                               <td className="px-8 py-8">
-                                <span className="px-4 py-2 bg-white text-indigo-600 text-[9px] font-black uppercase tracking-[0.2em] rounded-xl border border-indigo-50">{a.department || 'General'}</span>
+                                <span className="px-4 py-2 bg-white text-indigo-600 text-xs font-black uppercase tracking-[0.2em] rounded-xl border border-indigo-50">{a.department || 'General'}</span>
                               </td>
                               <td className="px-8 py-8 text-center font-black text-slate-500 text-xs italic tracking-tight">
                                 {formatEpochSeconds(a.scheduled_time)}
                               </td>
                               <td className="px-8 py-8 text-center">
-                                <span className={`px-5 py-2 rounded-full text-[9px] font-black tracking-[0.2em] uppercase border ${a.status === 'confirmed' ? 'bg-emerald-50 text-emerald-600 border-emerald-100' :
+                                <span className={`px-5 py-2 rounded-full text-xs font-black tracking-[0.2em] uppercase border ${a.status === 'confirmed' ? 'bg-emerald-50 text-emerald-600 border-emerald-100' :
                                   a.status === 'cancelled' ? 'bg-rose-50 text-rose-600 border-rose-100' : 'bg-amber-50 text-amber-600 border-amber-100'
                                   }`}>
                                   {a.status || 'Pending'}
@@ -578,7 +578,7 @@ export default function PatientDashboard({ onAuthChange }) {
             {activeTab === 'new' && (
               <div className="bg-white rounded-[4rem] shadow-2xl shadow-indigo-100/30 border border-slate-50 p-12 md:p-16 space-y-16 animate-fade-in">
                 <div className="space-y-4 border-b border-slate-50 pb-8">
-                  <div className="text-[10px] font-black text-indigo-400 uppercase tracking-[0.4em] mb-2 leading-none">Clinical Bridge</div>
+                  <div className="text-xs font-black text-indigo-400 uppercase tracking-[0.4em] mb-2 leading-none">Clinical Bridge</div>
                   <h3 className="text-5xl font-black text-slate-900 tracking-tighter italic leading-none">Create New <span className="text-sky-500 font-serif">Appointment</span></h3>
                   <p className="text-slate-400 font-medium text-lg leading-relaxed">Establish a direct encrypted connection with leading healthcare vanguards.</p>
                 </div>
@@ -586,7 +586,7 @@ export default function PatientDashboard({ onAuthChange }) {
                 <form className="grid md:grid-cols-2 gap-16" onSubmit={handleCreateAppointment}>
                   <div className="space-y-12">
                     <div className="space-y-4">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] px-2">Clinical Vertical</label>
+                      <label className="text-xs font-black text-slate-400 uppercase tracking-[0.3em] px-2">Clinical Vertical</label>
                       <select
                         className="w-full px-8 py-6 rounded-[2rem] border border-slate-100 bg-slate-50/50 font-black text-sm uppercase tracking-widest text-slate-700 italic focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all appearance-none cursor-pointer"
                         value={newDepartment}
@@ -601,7 +601,7 @@ export default function PatientDashboard({ onAuthChange }) {
                     </div>
 
                     <div className="space-y-4">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] px-2">Vanguard Specialist</label>
+                      <label className="text-xs font-black text-slate-400 uppercase tracking-[0.3em] px-2">Vanguard Specialist</label>
                       <select
                         className="w-full px-8 py-6 rounded-[2rem] border border-slate-100 bg-slate-50/50 font-black text-sm uppercase tracking-widest text-slate-700 italic focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all appearance-none disabled:opacity-40 cursor-pointer"
                         value={newDoctorEmail}
@@ -619,7 +619,7 @@ export default function PatientDashboard({ onAuthChange }) {
 
                   <div className="space-y-12">
                     <div className="space-y-4">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] px-2">Temporal Index (Date & Time)</label>
+                      <label className="text-xs font-black text-slate-400 uppercase tracking-[0.3em] px-2">Temporal Index (Date & Time)</label>
                       <input
                         className="w-full px-8 py-6 rounded-[2rem] border border-slate-100 bg-slate-50/50 font-black text-sm tracking-tighter text-slate-700 focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all"
                         type="datetime-local"
@@ -650,7 +650,7 @@ export default function PatientDashboard({ onAuthChange }) {
                   <div className="p-10 bg-emerald-50 border border-emerald-100 rounded-[3rem] flex items-center gap-6 animate-fade-in shadow-xl shadow-emerald-100/20">
                     <div className="w-16 h-16 rounded-[1.5rem] bg-emerald-100 flex items-center justify-center text-emerald-600 text-4xl shadow-inner">⚡</div>
                     <div>
-                      <p className="text-[10px] font-black text-emerald-400 uppercase tracking-[0.3em] mb-1">Transmission Success</p>
+                      <p className="text-xs font-black text-emerald-400 uppercase tracking-[0.3em] mb-1">Transmission Success</p>
                       <p className="font-black text-emerald-800 text-lg leading-tight italic">{bookingStatus}</p>
                     </div>
                   </div>

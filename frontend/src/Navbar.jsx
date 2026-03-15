@@ -6,7 +6,7 @@ function NavButton({ label, active, onClick }) {
       type="button"
       onClick={onClick}
       className={
-        'px-8 py-3 rounded-2xl text-sm font-bold uppercase tracking-wider transition-all duration-500 ' +
+        'px-8 py-3 rounded-2xl text-base font-bold uppercase tracking-wider transition-all duration-500 ' +
         (active
           ? 'bg-indigo-600 text-white shadow-2xl shadow-indigo-100'
           : 'text-slate-600 hover:text-indigo-600 hover:bg-slate-50')
@@ -18,7 +18,7 @@ function NavButton({ label, active, onClick }) {
   );
 }
 
-export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLoggedIn, isDoctorLoggedIn }) {
+export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLoggedIn, isDoctorLoggedIn, elderMode, setElderMode }) {
   const isLoggedIn = isAdmin || isPatientLoggedIn || isDoctorLoggedIn;
 
   const goToDashboard = () => {
@@ -36,7 +36,7 @@ export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLogg
   return (
     <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-2xl border-b border-slate-100">
       <div className="max-w-7xl mx-auto px-8">
-        <div className="h-24 flex items-center justify-between gap-8">
+        <div className="flex items-center justify-between gap-4 py-4 flex-wrap lg:flex-nowrap">
           <button
             type="button"
             onClick={() => onNavigate('home')}
@@ -51,7 +51,7 @@ export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLogg
               <div className="absolute -bottom-1 -right-1 w-5 h-5 bg-emerald-500 border-4 border-white rounded-full"></div>
             </div>
             <div className="text-left">
-              <div className="text-xs font-black text-indigo-600 uppercase tracking-widest leading-none mb-1">Clinical Protocol</div>
+              <div className="text-sm font-black text-indigo-600 uppercase tracking-widest leading-none mb-1">Clinical Protocol</div>
               <div className="text-3xl font-black text-slate-900 leading-none tracking-tighter">Secure<span className="text-indigo-600 font-serif">Kit</span></div>
             </div>
           </button>
@@ -65,6 +65,23 @@ export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLogg
           </nav>
 
           <div className="flex items-center gap-4">
+            <button
+              type="button"
+              onClick={() => setElderMode(!elderMode)}
+              className={
+                'flex items-center gap-2 px-5 py-3 rounded-2xl text-xs font-black uppercase tracking-widest transition-all duration-300 border ' +
+                (elderMode
+                  ? 'bg-amber-100 text-amber-700 border-amber-200'
+                  : 'bg-slate-50 text-slate-400 border-slate-100 hover:bg-slate-100')
+              }
+            >
+              <span className="text-lg">{elderMode ? '👵' : '👴'}</span>
+              <span>Elder View</span>
+              <div className={`w-8 h-4 rounded-full relative transition-colors ${elderMode ? 'bg-amber-400' : 'bg-slate-200'}`}>
+                <div className={`absolute top-0.5 w-3 h-3 bg-white rounded-full transition-all ${elderMode ? 'left-[1.125rem]' : 'left-0.5'}`}></div>
+              </div>
+            </button>
+
             {isLoggedIn ? (
               <>
                 <button
@@ -80,7 +97,7 @@ export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLogg
                 <button
                   type="button"
                   onClick={goToDashboard}
-                  className="px-8 py-4 rounded-[1.25rem] text-sm font-bold uppercase tracking-wide bg-slate-900 text-white hover:bg-indigo-600 transition-all shadow-xl hover:scale-105 active:scale-95"
+                  className="px-8 py-4 rounded-[1.25rem] text-base font-bold uppercase tracking-wide bg-slate-900 text-white hover:bg-indigo-600 transition-all shadow-xl hover:scale-105 active:scale-95"
                 >
                   Dashboard
                 </button>
@@ -90,14 +107,14 @@ export default function Navbar({ currentView, onNavigate, isAdmin, isPatientLogg
                 <button
                   type="button"
                   onClick={() => onNavigate('login')}
-                  className="px-8 py-4 rounded-[1.25rem] text-sm font-bold uppercase tracking-wide text-slate-600 hover:bg-slate-50 transition-all"
+                  className="px-8 py-4 rounded-[1.25rem] text-base font-bold uppercase tracking-wide text-slate-600 hover:bg-slate-50 transition-all"
                 >
                   Login
                 </button>
                 <button
                   type="button"
                   onClick={() => onNavigate('register')}
-                  className="px-10 py-4 rounded-[1.25rem] text-sm font-bold uppercase tracking-wide bg-indigo-600 text-white hover:bg-slate-900 transition-all shadow-xl shadow-indigo-100 hover:scale-105 active:scale-95"
+                  className="px-10 py-4 rounded-[1.25rem] text-base font-bold uppercase tracking-wide bg-indigo-600 text-white hover:bg-slate-900 transition-all shadow-xl shadow-indigo-100 hover:scale-105 active:scale-95"
                 >
                   Register
                 </button>

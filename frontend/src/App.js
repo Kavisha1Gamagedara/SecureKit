@@ -23,6 +23,7 @@ export default function App() {
   const [isAdmin, setIsAdmin] = useState(false);
   const [isPatientLoggedIn, setIsPatientLoggedIn] = useState(false);
   const [isDoctorLoggedIn, setIsDoctorLoggedIn] = useState(false);
+  const [elderMode, setElderMode] = useState(localStorage.getItem('securekit_elder_mode') === '1');
 
   // Inactivity timeout (e.g., 15 minutes) in milliseconds.
   const INACTIVITY_LIMIT_MS = 15 * 60 * 1000;
@@ -34,6 +35,17 @@ export default function App() {
     setIsPatientLoggedIn(!!localStorage.getItem('patient_token'));
     setIsDoctorLoggedIn(!!localStorage.getItem('doctor_token'));
   }, []);
+
+  // Sync elder mode class to body for global scaling overrides.
+  useEffect(() => {
+    if (elderMode) {
+      document.body.classList.add('elder-mode');
+      localStorage.setItem('securekit_elder_mode', '1');
+    } else {
+      document.body.classList.remove('elder-mode');
+      localStorage.setItem('securekit_elder_mode', '0');
+    }
+  }, [elderMode]);
 
   // Global inactivity tracker: listen for user input events and
   // automatically clear any active session after a period of no activity.
@@ -140,6 +152,8 @@ export default function App() {
         isAdmin={isAdmin}
         isPatientLoggedIn={isPatientLoggedIn}
         isDoctorLoggedIn={isDoctorLoggedIn}
+        elderMode={elderMode}
+        setElderMode={setElderMode}
       />
 
       <main className="w-full px-4 lg:px-10 xl:px-16 py-12 flex-1">

@@ -2246,3 +2246,9 @@ INFO:root:Doctor accessed profile: doc10@gmail.com
 INFO:root:Doctor doc10@gmail.com fetched assigned patient list (count=0)
 INFO:root:Patient login: kavgam@gmail.com
 INFO:root:New Patient Registered (TOTP created): kavgam8120@gmail.com
+INFO:root:Database connection initialized.
+INFO:root:Someone accessed the root page.
+INFO:root:Someone accessed the root page.
+INFO:root:Database connection initialized.
+INFO:root:Patient login: kavgam@gmail.com
+INFO:root:Patient accessed profile: kavgam@gmail.com

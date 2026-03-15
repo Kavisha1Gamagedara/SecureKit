@@ -90,12 +90,12 @@ export default function DoctorsPage({ onNavigate }) {
         </div>
 
         <div className="relative z-10 space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-indigo-300 text-[10px] font-black tracking-[0.3em] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-indigo-300 text-xs font-black tracking-[0.3em] uppercase">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             Specialist Network Live
           </div>
           <h2 className="text-4xl md:text-5xl font-black italic tracking-tighter italic">Clinical <span className="text-indigo-400 font-serif">Vanguards</span></h2>
-          <p className="text-slate-400 font-medium max-w-xl">
+          <p className="text-slate-400 font-medium max-w-xl text-lg">
             Authenticated medical professionals within the SecureKit ecosystem. Filter by vertical to find your specialist.
           </p>
         </div>
@@ -117,12 +117,12 @@ export default function DoctorsPage({ onNavigate }) {
       </section>
 
       {error && (
-        <div className="bg-rose-50 border border-rose-100 text-rose-600 p-6 rounded-[2rem] font-black text-[10px] uppercase tracking-widest animate-shake text-center shadow-lg shadow-rose-900/5 italic">
+        <div className="bg-rose-50 border border-rose-100 text-rose-600 p-6 rounded-[2rem] font-black text-xs uppercase tracking-widest animate-shake text-center shadow-lg shadow-rose-900/5 italic">
           Network Protocol Error: {error}
         </div>
       )}
       {status && (
-        <div className="bg-emerald-50 border border-emerald-100 text-emerald-600 p-6 rounded-[2rem] font-black text-[10px] uppercase tracking-widest text-center shadow-lg shadow-emerald-900/5 italic animate-fade-in">
+        <div className="bg-emerald-50 border border-emerald-100 text-emerald-600 p-6 rounded-[2rem] font-black text-xs uppercase tracking-widest text-center shadow-lg shadow-emerald-900/5 italic animate-fade-in">
           System Update: {status}
         </div>
       )}
@@ -131,10 +131,10 @@ export default function DoctorsPage({ onNavigate }) {
       <div className="bg-white rounded-[4rem] shadow-2xl shadow-indigo-100/50 border border-slate-50 p-10 md:p-16 space-y-12">
         <div className="grid gap-10 lg:grid-cols-3">
           <div className="lg:col-span-2 space-y-4">
-            <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em] px-4">Registry Scan (Query)</label>
+            <label className="text-xs font-black text-slate-400 uppercase tracking-[0.4em] px-4">Registry Scan (Query)</label>
             <div className="relative">
               <input
-                className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-bold text-slate-800 placeholder:text-slate-300 focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all outline-none"
+                className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-bold text-slate-800 placeholder:text-slate-300 focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all outline-none text-base"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Scan by name, bio-id, or vertical..."
@@ -145,9 +145,9 @@ export default function DoctorsPage({ onNavigate }) {
             </div>
           </div>
           <div className="space-y-4">
-            <label className="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em] px-4">Domain Filter</label>
+            <label className="text-xs font-black text-slate-400 uppercase tracking-[0.4em] px-4">Domain Filter</label>
             <select
-              className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-black text-xs uppercase tracking-widest text-slate-700 italic focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all appearance-none cursor-pointer"
+              className="w-full px-8 py-5 rounded-[2.5rem] bg-slate-50/50 border border-slate-100 font-black text-sm uppercase tracking-widest text-slate-700 italic focus:ring-8 focus:ring-indigo-500/5 focus:border-indigo-500 transition-all appearance-none cursor-pointer"
               value={department}
               onChange={(e) => setDepartment(e.target.value)}
             >
@@ -161,7 +161,7 @@ export default function DoctorsPage({ onNavigate }) {
           </div>
         </div>
 
-        <div className="text-[10px] font-black text-slate-300 uppercase tracking-[0.2em] border-b border-slate-50 pb-6 flex items-center justify-between">
+        <div className="text-xs font-black text-slate-300 uppercase tracking-[0.2em] border-b border-slate-50 pb-6 flex items-center justify-between">
           <span>Scan Results: {filteredDoctors.length} Specialists Identified</span>
           <span>Matrix Range: {doctors.length} Total</span>
         </div>
@@ -176,18 +176,18 @@ export default function DoctorsPage({ onNavigate }) {
                   <div className="w-16 h-16 rounded-2xl bg-white border border-slate-100 flex items-center justify-center text-4xl shadow-sm group-hover:rotate-6 transition-transform">🎓</div>
                   <div className="space-y-1">
                     <div className="text-2xl font-black text-slate-900 italic tracking-tight">{d.full_name || d.email}</div>
-                    <div className="text-[10px] font-black text-indigo-500 uppercase tracking-widest">{d.department || 'General Medicine'}</div>
+                    <div className="text-sm font-black text-indigo-500 uppercase tracking-widest">{d.department || 'General Medicine'}</div>
                   </div>
                 </div>
-                <div className="text-[9px] font-black text-slate-300 uppercase tracking-widest bg-white px-3 py-1.5 rounded-full border border-slate-50">{d.license_id ? `LIC: ${d.license_id}` : 'UNVERIFIED'}</div>
+                <div className="text-xs font-black text-slate-300 uppercase tracking-widest bg-white px-3 py-1.5 rounded-full border border-slate-50">{d.license_id ? `LIC: ${d.license_id}` : 'UNVERIFIED'}</div>
               </div>
 
-              <div className="mt-8 text-sm font-bold text-slate-500 break-all bg-white/50 p-4 rounded-2xl border border-slate-50 group-hover:border-indigo-50 transition-colors italic relative z-10">{d.email}</div>
+              <div className="mt-8 text-base font-bold text-slate-500 break-all bg-white/50 p-4 rounded-2xl border border-slate-50 group-hover:border-indigo-50 transition-colors italic relative z-10">{d.email}</div>
 
               <div className="mt-8 flex justify-end relative z-10">
                 <button
                   type="button"
-                  className="px-8 py-4 bg-slate-900 text-white rounded-[1.5rem] font-black text-[10px] uppercase tracking-[0.2em] hover:bg-indigo-600 transition-all shadow-xl active:scale-95 italic"
+                  className="px-8 py-4 bg-slate-900 text-white rounded-[1.5rem] font-black text-xs uppercase tracking-[0.2em] hover:bg-indigo-600 transition-all shadow-xl active:scale-95 italic"
                   onClick={() => selectDoctorForAppointment(d)}
                 >
                   Initiate Link
